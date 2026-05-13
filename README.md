@@ -1,2 +1,2 @@
-# uimero-product-page
-UIMERO Wireless Jelly Bra - Product Page (Built with Base44)
+UIMERO Wireless Jelly Bra 
+
